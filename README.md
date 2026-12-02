@@ -1,7 +1,7 @@
 # BREADTH-FIRST-SEARCH
 <h1>ExpNo 3 : Implement Breadth First Search Traversal of a Graph</h1> 
-<h3>Name: MOHAMED MUSTAFA HUSSAIN </h3>
-<h3>Register Number: 212224240091 </h3>
+<h3>Name: MOHAMED OBELESH R </h3>
+<h3>Register Number: 212224040228 </h3>
   
 <H3>Aim:</H3>
 <p>To Implement Breadth First Search Traversal of a Graph using Python 3.</p>
